@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[}APQ Settings](}APQ Settings.md)  
+[}APQ Settings](}APQ-Settings.md)  

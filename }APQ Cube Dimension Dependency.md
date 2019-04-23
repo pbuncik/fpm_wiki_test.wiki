@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[}APQ Cube Dependency](}APQ Cube Dependency.md)  
+[}APQ Cube Dependency](}APQ-Cube-Dependency.md)  

@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[}APQ Dimension Definition](}APQ Dimension Definition.md)  
+[}APQ Dimension Definition](}APQ-Dimension-Definition.md)  
