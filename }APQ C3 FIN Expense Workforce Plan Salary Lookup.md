@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[FIN Expense Workforce Planning](FIN-Expense-Workforce-Planning.md)  
+[FIN Expense Workforce Planning](FIN-Expense-Workforce-Planning)  

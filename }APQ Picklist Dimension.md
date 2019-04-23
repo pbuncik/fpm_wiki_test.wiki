@@ -1,6 +1,6 @@
 ## Description
 ## Full Cube Dependencies
-[}APQ Dimension Defaults](}APQ-Dimension-Defaults.md)  
-[}APQ Picklist Dimension](}APQ-Picklist-Dimension.md)  
-[}APQ Settings](}APQ-Settings.md)  
-[}ElementAttributes_}APQ Picklist Dimension Measure](}ElementAttributes_}APQ-Picklist-Dimension-Measure.md)  
+[}APQ Dimension Defaults](}APQ-Dimension-Defaults)  
+[}APQ Picklist Dimension](}APQ-Picklist-Dimension)  
+[}APQ Settings](}APQ-Settings)  
+[}ElementAttributes_}APQ Picklist Dimension Measure](}ElementAttributes_}APQ-Picklist-Dimension-Measure)  

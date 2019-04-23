@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[}CubeSecurity](}CubeSecurity.md)  
+[}CubeSecurity](}CubeSecurity)  
