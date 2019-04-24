@@ -1,3 +1,4 @@
 ## Description
 ## Full Cube Dependencies
-Cube doesn't have any cube dependencies.  
+[}APQ Security Manage Object Access](}APQ-Security-Manage-Object-Access)  
+[}ElementAttributes_}APQ TM1 Object Type](}ElementAttributes_}APQ-TM1-Object-Type)  

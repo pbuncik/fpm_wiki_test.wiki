@@ -1,3 +1,3 @@
 ## Description
 ## Full Cube Dependencies
-[}APQ Settings](}APQ-Settings)  
+Cube doesn't have any cube dependencies.  

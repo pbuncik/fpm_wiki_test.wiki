@@ -1,3 +1,5 @@
 ## Description
+ The cube **}APQ Reconciliation Setup** is part of the Apliqode Framework **Reconciliation** family of cubes which perform automated reconciliation  checks of inter- or intra- cube values.  An example of how to use and configure the **Reconciliation Module** is included in the Apliqode Framework  Demo Applcation using the **Sales Cube** family as an example.  
+  }APQ Reconciliation Setup is the starting point for the automated reconciliation application. This is where is initial setup occurs for each reconciliation  item where a cube reference and description is entered.  For Reconciliation Items there is further setup in the **}APQ Reconciliation Setup Detail**  cube where any dimension elements where the **Default Member** defined in **}APQ Dimension Defaults** will not be used then these are defined  (or the default overwritten).  For Comparison Check Pairs all necessary setup is performed in this cube only.  
 ## Full Cube Dependencies
 [}APQ Reconciliation Setup](}APQ-Reconciliation-Setup)  
