@@ -4,8 +4,7 @@
  * Dimension (mandatory) the dimension on which parallelization will be calrried out.  (Picklist of dimension to select is refined if optional cube parameter is entered).  
  * Hierarchy (mandatory) the consolidated node under which the parallelization will be carried out  * Level (mandatory) the level of the selected dimension which the hierarchy will be "chunked" into  * ParameterDim (mandatory) the name of the parameter in the process which identifies the dimension selection entry where the entry for Dimension will be entered as the parameter value  * ParameterEle (mandatory) the name of the parameter in the process which identified dimension element identifying the "chunk" or slice of the parallelized process where the combination of hierarchy and level will ultimatelly drive the parameter value.  
   E.g. how this works:  
- Dimension to parellalize on selected as Month, hierarchy selected is Total Year (should normally be a hierarchy containing all elements),  
- Level selected is 1.  This will result in a maximum parelallization of 4x since this will resolve to Q1,Q2,Q3,Q4 as the level 1 elements under  Total Year.  If Level = 0 was entered this would result in 12x parallelization.  
+ Dimension to parellalize on selected as Month, hierarchy selected is Total Year (should normally be a hierarchy containing all elements),  Level selected is 1.  This will result in a maximum parelallization of 4x since this will resolve to Q1,Q2,Q3,Q4 as the level 1 elements under  Total Year.  If Level = 0 was entered this would result in 12x parallelization.  
       
 **Note:**     
  This is a lookup cube with limited dimensionality and so does not require SkipCheck or Feeders.  
